@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Autetest_Monday/static/css/main.a75871b9.css",
+    "main.js": "/Autetest_Monday/static/js/main.f7b55136.js",
+    "static/js/787.177e23c2.chunk.js": "/Autetest_Monday/static/js/787.177e23c2.chunk.js",
+    "index.html": "/Autetest_Monday/index.html",
+    "main.a75871b9.css.map": "/Autetest_Monday/static/css/main.a75871b9.css.map",
+    "main.f7b55136.js.map": "/Autetest_Monday/static/js/main.f7b55136.js.map",
+    "787.177e23c2.chunk.js.map": "/Autetest_Monday/static/js/787.177e23c2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a75871b9.css",
+    "static/js/main.f7b55136.js"
+  ]
+}
